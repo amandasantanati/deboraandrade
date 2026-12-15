@@ -1,0 +1,10 @@
+.DS_Store
+.claude
+docs/
+node_modules/
+
+# CI generated files
+assets/css/style.min.css
+assets/js/main.min.js
+# Local build output
+_site/

@@ -1,0 +1,112 @@
+/* Fonts: self-hosted (latin subset, variable weight) */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/big-shoulders-display-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/instrument-sans-latin.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth bg-white font-sans text-ink antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  :focus-visible {
+    @apply outline outline-[3px] outline-offset-2 outline-accent;
+  }
+
+  /* Without JS the mobile menu stays open and the toggle is hidden */
+  .no-js .nav-menu {
+    @apply flex;
+  }
+  .no-js .nav-toggle {
+    @apply hidden;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-[72px];
+  }
+
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .section-title {
+    @apply font-display text-5xl font-black leading-[0.95] sm:text-6xl lg:text-7xl;
+  }
+
+  .section-lead {
+    @apply max-w-lg text-base leading-relaxed sm:text-lg;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-2.5 self-start rounded-md border-2 border-accent bg-black/10 px-3.5 py-1.5 text-[15px] font-semibold;
+  }
+  .badge-dot {
+    @apply h-3 w-3 rounded-full bg-accent shadow-[0_0_12px_#ff3b2f];
+  }
+
+  .tag {
+    @apply rounded-full border border-white/50 px-4 py-1.5 text-[15px];
+  }
+
+  .btn {
+    @apply inline-flex min-h-[52px] items-center justify-center rounded-full px-[26px] text-[17px] font-semibold no-underline transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-accent-dark text-white hover:bg-accent-darker;
+  }
+  .btn-outline {
+    @apply btn border-2 border-white text-white hover:bg-white hover:text-brand;
+  }
+
+  .stat-value {
+    @apply font-display text-3xl font-black text-brand sm:text-4xl;
+  }
+
+  .list-row {
+    @apply border-b border-white/25 py-2.5;
+  }
+
+  .card-title {
+    @apply mb-2.5 font-display text-[28px] font-extrabold leading-tight;
+  }
+
+  .timeline-row {
+    @apply flex flex-col gap-1 border-b py-2.5 sm:flex-row sm:gap-5;
+  }
+  .timeline-year {
+    @apply flex shrink-0 items-center gap-1.5 font-display text-xl font-extrabold text-brand sm:w-[120px];
+  }
+
+  .contact-link {
+    @apply block border-t-[3px] border-white pt-[18px] no-underline hover:text-brand-100;
+  }
+  .contact-label {
+    @apply mb-1.5 block text-[15px] text-brand-200;
+  }
+  .contact-value {
+    @apply break-words font-display text-2xl font-extrabold sm:text-[32px];
+  }
+}
