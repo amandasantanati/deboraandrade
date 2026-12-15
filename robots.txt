@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.deboraandrade.com.br/sitemap.xml
+Sitemap: https://www.deborandrade.com.br/sitemap.xml
