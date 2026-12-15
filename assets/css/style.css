@@ -100,6 +100,20 @@
     @apply flex shrink-0 items-center gap-1.5 font-display text-xl font-extrabold text-brand sm:w-[120px];
   }
 
+  .case-link {
+    @apply inline-flex flex-wrap items-baseline gap-x-2 text-white underline underline-offset-4 hover:text-accent-soft;
+  }
+  .case-link-tag {
+    @apply text-[15px] text-accent-soft;
+  }
+
+  .pdf-modal {
+    @apply m-auto h-[92vh] max-h-none w-[min(1100px,94vw)] max-w-none overflow-hidden rounded-2xl bg-white p-0 text-ink shadow-2xl;
+  }
+  .pdf-modal::backdrop {
+    background: rgb(21 21 28 / 0.75);
+  }
+
   .contact-link {
     @apply block border-t-[3px] border-white pt-[18px] no-underline hover:text-brand-100;
   }
