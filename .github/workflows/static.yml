@@ -38,7 +38,7 @@ jobs:
       - name: Montar pasta pública (_site)
         run: |
           mkdir -p _site/assets/css _site/assets/js
-          cp index.html 404.html robots.txt sitemap.xml CNAME _site/
+          cp index.html 404.html robots.txt sitemap.xml site.webmanifest CNAME _site/
           cp assets/css/style.min.css _site/assets/css/
           cp assets/js/main.min.js _site/assets/js/
           cp -R assets/fonts assets/images assets/pdf _site/assets/

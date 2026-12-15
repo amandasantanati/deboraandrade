@@ -19,13 +19,17 @@
   <meta property="og:title" content="Débora Andrade | Jornalista e comunicadora">
   <meta property="og:description" content="Mais de 20 anos em rádio, TV, assessoria de imprensa e comunicação política e governamental.">
   <meta property="og:url" content="https://www.deborandrade.com.br/">
-  <meta property="og:image" content="https://www.deborandrade.com.br/assets/images/profile.jpeg">
-  <meta property="og:image:width" content="1023">
-  <meta property="og:image:height" content="1537">
-  <meta property="og:image:alt" content="Retrato de Débora Andrade">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://www.deborandrade.com.br/assets/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Débora Andrade, comunicadora com mais de 20 anos em rádio, TV, assessoria de imprensa e comunicação política">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.min.css">
@@ -101,7 +105,9 @@
         </div>
 
         <picture class="relative block aspect-[4/5] overflow-hidden rounded-2xl bg-brand-600 lg:aspect-auto lg:min-h-[560px] lg:w-[460px] lg:shrink-0 xl:w-[520px]">
-          <source srcset="assets/images/profile.webp" type="image/webp">
+          <source type="image/webp"
+                  srcset="assets/images/profile-480.webp 480w, assets/images/profile-768.webp 768w, assets/images/profile-1023.webp 1023w"
+                  sizes="(min-width: 1280px) 520px, (min-width: 1024px) 460px, calc(100vw - 48px)">
           <img src="assets/images/profile.jpeg" width="1023" height="1537" alt="Retrato de Débora Andrade" class="absolute inset-0 h-full w-full object-cover object-[50%_25%]" fetchpriority="high">
         </picture>
       </div>
@@ -214,20 +220,15 @@
       <div class="container-site flex flex-col gap-11">
         <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
           <h2 id="titulo-conteudos" class="section-title">Conteúdos</h2>
-          <p class="section-lead max-w-[520px] text-ink-muted">Vídeo, texto e digital: uma amostra do trabalho em cada formato.</p>
+          <p class="section-lead max-w-[520px] text-ink-muted">Vídeo e digital: uma amostra do trabalho em cada formato.</p>
         </div>
 
-        <ul class="grid gap-8 md:grid-cols-3">
+        <ul class="grid gap-8 md:grid-cols-2">
           <li class="flex flex-col gap-3.5 border-t-[3px] border-ink pt-[18px]">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2333e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>
             <h3 class="font-display text-[30px] font-extrabold">Vídeo</h3>
             <p class="text-[15px] leading-normal">Produção, reportagem e edição de texto na Aperipê TV, de 2007 a 2009.</p>
             <a href="https://youtube.com/playlist?list=PLA8hNljAle20" target="_blank" rel="noopener noreferrer" class="mt-auto inline-flex min-h-[44px] items-center gap-1.5 text-[15px] font-semibold text-brand underline underline-offset-4">Assistir no YouTube<span class="sr-only"> (abre em nova aba)</span><span aria-hidden="true">↗</span></a>
-          </li>
-          <li class="flex flex-col gap-3.5 border-t-[3px] border-ink pt-[18px]">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2333e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h4"/></svg>
-            <h3 class="font-display text-[30px] font-extrabold">Texto</h3>
-            <p class="text-[15px] leading-normal">Web writing, redação de campanha, releases e assessoria de imprensa para parlamentares e órgãos públicos.</p>
           </li>
           <li class="flex flex-col gap-3.5 border-t-[3px] border-ink pt-[18px]">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2333e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
