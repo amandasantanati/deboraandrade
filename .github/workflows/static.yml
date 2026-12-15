@@ -45,6 +45,18 @@ jobs:
           find _site -name ".DS_Store" -delete
           echo "Arquivos publicados:" && find _site -type f | sort
 
+      # Versão do commit nos links de CSS/JS: evita misturar HTML novo com CSS/JS antigo em cache
+      - name: Versionar CSS/JS e datar o sitemap
+        run: |
+          V="${GITHUB_SHA::7}"
+          sed -i "s#style\.min\.css\"#style.min.css?v=$V\"#g; s#main\.min\.js\"#main.min.js?v=$V\"#g" _site/*.html
+          grep -q "style.min.css?v=$V" _site/index.html
+          grep -q "main.min.js?v=$V" _site/index.html
+          D="$(git log -1 --format=%cs)"
+          sed -i "s#<lastmod>[^<]*</lastmod>#<lastmod>$D</lastmod>#" _site/sitemap.xml
+          grep -q "<lastmod>$D</lastmod>" _site/sitemap.xml
+          echo "Versão dos assets: $V | lastmod do sitemap: $D"
+
       # Nome único por tentativa: "Re-run all jobs" não gera dois artefatos com o mesmo nome
       - name: Definir nome do artefato
         id: artifact
